@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   font-family: 'Poppins', sans-serif;
+   background: rgb(4, 8, 26); 
+   color: white;
+   min-height: 100vh;
+   position: relative;
+   overflow-x: hidden;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.navbar ul{
+    list-style-type: none;
+    background-color: rgb(4, 8, 26);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+.navbar a{
+    text-decoration: none;
+    padding: 15px;
+    color: rgb(168, 174, 192);
+    display: block;
+}
+.navbar li{
+    float: left;
+}
+.navbar a:hover{
+    background-color: rgba(29, 70, 229, 0.15);
+}
+.nav-links{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+.nav-links a{
+    text-decoration: none;
+    color: rgb(183, 187, 204);
+    font-size: 1rem;
+    transition: 3s;
+}
+.logo{
+    display: flex;
+    align-items: flex-start;
+    font-size: 2rem;
+    font-weight: 700;
+    color: rgb(94, 234, 212);
+    letter-spacing: 1px;
+}
+.logo span{
+    color: rgb(255, 255, 255);
+}
+.hero{
+    min-height: calc(100vh-90px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+.hero h1{
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+.hero p{
+    max-width: 720px;
+    color: rgb(168, 174, 192);
+    font-size: 1.35rem;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+.badge{
+    background: rgba(29, 70, 229, 0.15);
+    color:  rgb(94, 234, 212);
+    border: 1px solid rgba(29, 70, 229, 0.15);
+    padding: 10px 22px;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+.cta-btn{
+    display: inline-block;
+    background: rgb(94, 234, 212);
+    color: rgb(17, 24, 39);
+    text-decoration: none;
+    font-weight: 600px;
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+.cta-btn :hover{
+    transform: translateY(-3px);
+    background: rgb(94, 234, 212);
+    box-shadow: 0 10px 25px rgba(79, 209, 192, 0.25);
+}
